@@ -10,8 +10,8 @@
 
 <br/>
 
-[![Download Aureo](https://img.shields.io/badge/Download-Aureo%20for%20Windows-7c3aed?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Saifbro01/aureo-releases/releases/download/v1.8.3/Aureo.Setup.1.8.3.exe)
-[![Latest release](https://img.shields.io/badge/Latest-v1.8.3-2563eb?style=for-the-badge)](https://github.com/Saifbro01/aureo-releases/releases/latest)
+[![Download Aureo](https://img.shields.io/badge/Download-Aureo%20for%20Windows-7c3aed?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Saifbro01/aureo-releases/releases/download/v1.9.0/Aureo.Setup.1.9.0.exe)
+[![Latest release](https://img.shields.io/badge/Latest-v1.9.0-2563eb?style=for-the-badge)](https://github.com/Saifbro01/aureo-releases/releases/latest)
 [![Free](https://img.shields.io/badge/Price-Free-16a34a?style=for-the-badge)](https://github.com/Saifbro01/aureo-releases/releases/latest)
 
 <br/>
@@ -31,13 +31,13 @@
 
 <div align="center">
 
-### [Direct Download — Aureo v1.8.3 for Windows](https://github.com/Saifbro01/aureo-releases/releases/download/v1.8.3/Aureo.Setup.1.8.3.exe)
+### [Direct Download — Aureo v1.9.0 for Windows](https://github.com/Saifbro01/aureo-releases/releases/download/v1.9.0/Aureo.Setup.1.9.0.exe)
 
 **Always-latest page:** https://github.com/Saifbro01/aureo-releases/releases/latest
 
 </div>
 
-1. Download `Aureo.Setup.1.8.3.exe`
+1. Download `Aureo.Setup.1.9.0.exe`
 2. Run the installer
 3. Open Aureo and start browsing
 
@@ -152,7 +152,7 @@ Everyone may download and use Aureo. This repository contains the public install
 
 <br/>
 
-[![Download Aureo](https://img.shields.io/badge/Download%20Aureo%20Now-v1.8.3%20for%20Windows-7c3aed?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Saifbro01/aureo-releases/releases/download/v1.8.3/Aureo.Setup.1.8.3.exe)
+[![Download Aureo](https://img.shields.io/badge/Download%20Aureo%20Now-v1.9.0%20for%20Windows-7c3aed?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Saifbro01/aureo-releases/releases/download/v1.9.0/Aureo.Setup.1.9.0.exe)
 
 ### AUREO
 

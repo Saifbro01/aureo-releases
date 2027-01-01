@@ -10,6 +10,7 @@
 
 <br/>
 
+[![Get it on GitHub](https://img.shields.io/badge/GET_IT_ON-GitHub-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Saifbro01/aureo-releases/releases/latest/download/Aureo.Setup.1.9.0.exe)
 [![Download Aureo](https://img.shields.io/badge/Download-Aureo%20for%20Windows-7c3aed?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Saifbro01/aureo-releases/releases/download/v1.9.0/Aureo.Setup.1.9.0.exe)
 [![Latest release](https://img.shields.io/badge/Latest-v1.9.0-2563eb?style=for-the-badge)](https://github.com/Saifbro01/aureo-releases/releases/latest)
 [![Free](https://img.shields.io/badge/Price-Free-16a34a?style=for-the-badge)](https://github.com/Saifbro01/aureo-releases/releases/latest)
@@ -161,3 +162,4 @@ Everyone may download and use Aureo. This repository contains the public install
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,35:2563eb,65:5b21b6,100:1a0533&height=120&section=footer" width="100%" alt=""/>
 
 </div>
+
